@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính học phí Codestar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Máy tính học phí Codestar</h1>
+        <p class="subtitle">Mã giảm giá mẫu: CODESTAR10, CODESTAR20, VIP500</p>
+
+        <div id="errorBox" class="error-box hidden" role="alert">
+            <strong>Có lỗi xảy ra:</strong>
+            <ul id="errorList"></ul>
+        </div>
+
+        <form id="tuitionForm" method="POST" action="">
+            <div class="field">
+                <label for="course">Chọn khoá học</label>
+                <select id="course" name="course">
+                    <option value="FE">FE (6.000.000đ)</option>
+                    <option value="BE">BE (7.000.000đ)</option>
+                    <option value="Fullstack">Fullstack (12.000.000đ)</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="promoCode">Mã giảm giá</label>
+                <input type="text" id="promoCode" name="promo_code" placeholder="Nhập mã giảm giá nếu có">
+            </div>
+
+            <div class="field">
+                <label>Hình thức thanh toán</label>
+                <div class="radio-group">
+                    <label class="radio-item">
+                        <input type="radio" name="plan" value="installment_3" checked>
+                        Trả góp 3 tháng
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="plan" value="full">
+                        Thanh toán 1 lần
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit">Tính học phí</button>
+        </form>
+
+        <section id="resultBox" class="summary hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
